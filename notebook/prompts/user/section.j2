@@ -1,0 +1,12 @@
+Rédige la section "{{ section_name }}" du cours "{{ course_title }}".  
+
+Contraintes : 
+- Durée estimée : {{ section_duration }}  
+- Fournis uniquement le texte brut
+
+Contexte pour rédiger la section :  
+- Description : {{ section_content }}  
+- Points clés à couvrir :  
+{% for point in section_points %}
+  - {{ point }}
+{% endfor %}
